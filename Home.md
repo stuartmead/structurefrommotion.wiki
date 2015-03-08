@@ -1,0 +1,1 @@
+Welcome to the structurefrommotion wiki! This wiki will serve as a guide and manual for operation of the project. Please ensure you have read the [readme](https://github.com/stuartmead/structurefrommotion/blob/master/README.md) and have successfully built the plugin.
