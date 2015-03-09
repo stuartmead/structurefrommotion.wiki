@@ -23,4 +23,5 @@ Using the VisualSFM GUI do the following steps:
 
 This can also be run from executing the following system commands through workspace:  
 `VisualSFM sfm+import data output.nvm matches.txt `  
-`VisualSFM loadnvm+pmvs output.nvm dense.nvm`
+`VisualSFM loadnvm+pmvs output.nvm dense.nvm`  
+This will output a .ply file which you can then analyse and process using PointCloudPlugin.
