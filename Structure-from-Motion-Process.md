@@ -21,7 +21,7 @@ Using the VisualSFM GUI do the following steps:
 3. Run the sparse reconstruction (SfM>Reconstruct Sparse)  
 4. Run the dense reconstruction (SfM>Reconstruct Dense)  
 
-This can also be run from executing the following system commands through workspace:  
+This can also be run from executing the following system commands using the SystemCommand operation:  
 `VisualSFM sfm+import data output.nvm matches.txt `  
 `VisualSFM loadnvm+pmvs output.nvm dense.nvm`  
 This will output a .ply file which you can then analyse and process using PointCloudPlugin.
