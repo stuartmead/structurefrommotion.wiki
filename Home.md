@@ -1,1 +1,3 @@
 Welcome to the structurefrommotion wiki! This wiki will serve as a guide and manual for operation of the project. Please ensure you have read the [readme](https://github.com/stuartmead/structurefrommotion/blob/master/README.md) and have successfully built the plugin.
+
+To get started, see the [example process page] (https://github.com/stuartmead/structurefrommotion/wiki/Structure-from-Motion-Process). Note you may benefit from understanding [how Workspace] (https://github.com/stuartmead/structurefrommotion/wiki/Getting-started-with-workspace) and [image matching] (https://github.com/stuartmead/structurefrommotion/wiki/Image-matching) works first.
